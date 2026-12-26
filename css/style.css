@@ -209,3 +209,6 @@ footer li{list-style:none;padding:3px 0}
   .reveal{opacity:1;transform:none}
   html{scroll-behavior:auto}
 }
+
+/* keep WhatsApp button above the Netlify badge */
+.fab { bottom: 84px; }
